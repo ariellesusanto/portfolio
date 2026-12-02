@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arielle Susanto — Healthcare × AI Portfolio</title>
-<meta name="description" content="Arielle Susanto — UC Berkeley MPH candidate (Health Policy & Management) building AI systems for healthcare operations. Portfolio including Health Canopy for hospital inventory and supply chain, Provider Connect for care coordination, and Patient Flow Board for hospital bed flow.">
+<meta name="description" content="Arielle Susanto — UC Berkeley MPH candidate (Health Policy & Management) building AI systems for healthcare operations. Portfolio including Health Canopy for hospital inventory and supply chain, Ginger, an SMS AI care agent for older adults, Provider Connect for care coordination, and Patient Flow Board for hospital bed flow.">
 <meta name="author" content="Arielle Susanto">
 <meta name="keywords" content="Arielle Susanto, healthcare AI, MPH, UC Berkeley, health policy, healthcare operations, Health Canopy, Provider Connect">
 <link rel="canonical" href="https://ariellesusanto.com/">
@@ -529,8 +529,9 @@
 
   .contact-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 32px;
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    gap: 32px 96px;
     border-top: 1px solid var(--rule);
     padding-top: 32px;
   }
@@ -641,7 +642,6 @@
     <div class="topbar-right">
       <a href="#work">Projects</a>
       <a href="#about">My Story</a>
-      <a href="assets/resume.pdf" target="_blank" rel="noopener" download="Arielle Susanto Resume.pdf">Resume</a>
       <a href="#contact">Contact</a>
     </div>
   </div>
@@ -707,7 +707,28 @@
     </article>
 
     <article class="project fade">
-      <div class="project-num">02 / Prototype</div>
+      <div class="project-num">02 / Product</div>
+      <div class="project-body">
+        <div>
+          <h3 class="project-title">Ginger</h3>
+          <p class="project-tag">SMS AI care agent for older adults</p>
+          <p class="project-desc">
+            Older adults managing chronic conditions rarely want another app, but they do text. Ginger is an AI agent that runs entirely over SMS, handling chronic-care check-ins, medication reminders, and appointments. Shipped in one week with an engineer, and shaped by ongoing user discovery with older adults through senior center volunteering.
+          </p>
+          <a href="https://gingercare.ai" target="_blank" rel="noopener" class="project-cta">Open project →</a>
+          <a href="https://ginger-blue.vercel.app" target="_blank" rel="noopener" class="project-cta" style="margin-left:24px;">Try the demo →</a>
+        </div>
+        <dl class="project-meta">
+          <div class="pm-row"><dt>Role</dt><dd>Product lead</dd></div>
+          <div class="pm-row"><dt>Stack</dt><dd>LLM agents · SMS · Supabase</dd></div>
+          <div class="pm-row"><dt>Domain</dt><dd>Aging + chronic care</dd></div>
+          <div class="pm-row"><dt>Year</dt><dd>2026</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="project fade">
+      <div class="project-num">03 / Prototype</div>
       <div class="project-body">
         <div>
           <h3 class="project-title">Provider Connect</h3>
@@ -728,7 +749,7 @@
     </article>
 
     <article class="project fade">
-      <div class="project-num">03 / Prototype</div>
+      <div class="project-num">04 / Prototype</div>
       <div class="project-body">
         <div>
           <h3 class="project-title">Patient Flow Board</h3>
@@ -758,12 +779,12 @@
     <div class="about-grid">
       <div class="about-prose">
         <p class="fade">
-          I'm <em>Arielle</em>, an MPH candidate at UC Berkeley focused on<br>
-          healthcare operations, strategy, and AI-driven systems design. My interest in healthcare operations started through hands-on experience in hospital safety and accreditation, where I supported Joint Commission International (JCI) compliance efforts and worked across departments to improve processes. Through that work, I saw that many of the biggest challenges in healthcare don't come from clinical care itself, but from the <em>operational systems behind it</em>: fragmented workflows, administrative burden, and inefficiencies that slow everything down.
+          I'm <em>Arielle</em>, a healthcare product builder and<br>
+          MPH candidate at UC Berkeley. I work inside health systems alongside the clinicians and staff who run them, learning how the work actually gets done and then building the software that makes it faster. It started with hospital accreditation: supporting Joint Commission International (JCI) readiness at Siloam Cancer Hospital, I saw that many of healthcare's hardest problems don't sit in clinical care itself, but in the <em>operational systems behind it</em>: fragmented workflows, administrative burden, and handoffs that slow everything down.
         </p>
         <p class="fade">
-          Since then, I've focused on understanding and identifying bottlenecks<br>
-          within healthcare systems by analyzing existing workflows and how they function in practice. My work centers on continuously learning from current processes and using those insights to design and prototype solutions that reduce operational friction. I actively leverage and stay up to date with emerging technologies, including <em>agent-based AI systems</em>, to push workflows to their highest efficiency and improve how complex systems operate.
+          Since then, I've worked on those problems from every side of the system:<br>
+          the county hospital, the health plan, the integrated delivery system, and the patient's own phone. At Contra Costa Regional Medical Center, I built and deployed Health Canopy with nursing informatics and operations staff and evaluated AI vendors with the CNIO. At Blue Shield of California, I built a multimodal LLM agent for member services and presented the roadmap to directors and VPs. Now I'm leading an access initiative at Kaiser Permanente to get rehab patients seen within 15 days of referral, and building Ginger, an SMS <em>AI care agent</em> for older adults.
         </p>
       </div>
 
@@ -771,11 +792,11 @@
         <dl>
           <div>
             <dt>Now</dt>
-            <dd><span class="org">Blue Shield of California</span><br>Agentic AI strategy, payer side</dd>
+            <dd><span class="org">Kaiser Permanente</span><br>Rehab access, Ease of Getting Care</dd>
           </div>
           <div>
             <dt>Also</dt>
-            <dd><span class="org">Institute on Aging</span><br>ECM program evaluation</dd>
+            <dd><span class="org">Ginger</span><br>SMS AI care agent, product lead</dd>
           </div>
           <div>
             <dt>Studying</dt>
@@ -802,10 +823,18 @@
 
     <div class="exp-list">
       <div class="exp-row fade">
+        <div class="exp-date">Oct 2026 — Present</div>
+        <div>
+          <div class="exp-org">Kaiser Permanente</div>
+          <div class="exp-role">Graduate Consultant — Ease of Getting Care, Rehabilitation Services</div>
+        </div>
+        <div class="exp-loc">Northern California</div>
+      </div>
+      <div class="exp-row fade">
         <div class="exp-date">Jun — Aug 2026</div>
         <div>
           <div class="exp-org">Contra Costa Regional Medical Center</div>
-          <div class="exp-role">Safety, Performance and Improvement Intern</div>
+          <div class="exp-role">Quality, Safety &amp; Performance Improvement Intern · Clinical Informatics</div>
         </div>
         <div class="exp-loc">Martinez, CA</div>
       </div>
@@ -863,10 +892,6 @@
       <div>
         <div class="ci-label">LinkedIn</div>
         <div class="ci-value"><a href="https://www.linkedin.com/in/ariellesusanto" target="_blank">/in/ariellesusanto</a></div>
-      </div>
-      <div>
-        <div class="ci-label">Resume</div>
-        <div class="ci-value"><a href="assets/resume.pdf" target="_blank" download="Arielle Susanto Resume.pdf">Download PDF ↓</a></div>
       </div>
       <div>
         <div class="ci-label">Location</div>
